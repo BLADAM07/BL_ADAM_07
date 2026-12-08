@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08080a">
+  <title>404 — Page Not Found | BL_ADAM_07</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #08080a; --ink: #f3f3f5; --muted: #9c9ca6; --line: #232329; --red: #f03e3e; --red2: #ff5a5a; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: radial-gradient(700px 400px at 50% 20%, rgba(240, 62, 62, .12), transparent 65%), var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', Arial, sans-serif;
+    }
+    .box {
+      width: min(520px, 100%);
+      padding: 40px 34px;
+      border: 1px solid var(--line);
+      background: #0c0c10;
+    }
+    .code {
+      font-family: 'Space Grotesk', Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+    h1 {
+      font-family: 'Space Grotesk', Arial, sans-serif;
+      font-size: clamp(36px, 6vw, 56px);
+      line-height: 1;
+      letter-spacing: -.04em;
+      margin: 14px 0 12px;
+    }
+    p { margin: 0 0 28px; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 20px;
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      transition: background .2s;
+    }
+    a:hover { background: var(--red2); }
+  </style>
+</head>
+<body>
+  <main class="box">
+    <span class="code">Error 404</span>
+    <h1>Page not found.</h1>
+    <p>The requested route does not exist on this portfolio. Return to the main page to browse 3D work and video edits.</p>
+    <a id="homeLink" href="./">Back to portfolio <span aria-hidden="true">→</span></a>
+  </main>
+  <script>
+    (function () {
+      var parts = window.location.pathname.split('/').filter(Boolean);
+      var link = document.getElementById('homeLink');
+      if (window.location.hostname.endsWith('.github.io') && parts.length > 0) {
+        link.setAttribute('href', '/' + parts[0] + '/');
+      }
+    })();
+  </script>
+</body>
+</html>
