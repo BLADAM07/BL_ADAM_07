@@ -1,65 +1,99 @@
 # BL_ADAM_07 — Creative Portfolio
 
-Static portfolio website for **BL_ADAM_07** showcasing 3D modelling (Blender), video editing (Adobe Premiere Pro), and digital content creation. Built with semantic HTML5, modern CSS, and vanilla JavaScript — zero build tools or dependencies required.
+A personal creative multimedia portfolio showcasing my work in **3D Modelling, Video Editing, and Digital Content Creation**.
+
+## About
+
+I'm BL_ADAM_07, a creative multimedia artist interested in transforming ideas into visual experiences.
+
+This portfolio brings together my personal 3D projects, video editing experience, and gaming content creation.
+
+## Creative Departments
+
+### 1. 3D Modelling
+Created using **Blender 5.2**.
+
+Featured projects:
+- **ICE DAGGER** — Original fantasy dagger model featuring an icy metallic appearance.
+- **HOME** — 3D building and environment modelling project.
+
+The gallery includes final renders, alternate views, wireframe screenshots, and material previews.
+
+### 2. Video Editing
+Created using **Adobe Premiere Pro**.
+
+Areas of work:
+- Freelance client video editing
+- Gaming video editing
+- Video post-production
+- Visual effects and transitions
+
+### 3. YouTube & Gaming
+Gaming content and digital creation through my YouTube channel:
+
+**BL_ADAM_07**
+
+## Tools & Technologies
+
+- Blender — 3D Modelling
+- Adobe Premiere Pro — Video Editing
+- HTML5 — Website Structure
+- CSS3 — Website Styling
+- JavaScript — Interactive Elements
+
+## Website Features
+
+- Minimal and professional design
+- Black, white and red colour theme
+- Responsive layout for desktop and mobile
+- Interactive project image gallery
+- Dedicated creative project sections
+- Social media and contact links
 
 ## Project Structure
 
 ```text
-D:\website
-├─ .github/workflows/deploy.yml   GitHub Pages deployment workflow
-├─ .gitignore                     OS & log exclusions
-├─ .nojekyll                      Bypass Jekyll processing on GitHub Pages
-├─ 404.html                       Custom fallback page for GitHub Pages
-├─ favicon.png                    Browser tab icon
-├─ index.html                     Main semantic document & structured metadata
-├─ README.md                      Documentation
-├─ start.bat                      One-click local preview server (Windows)
-├─ assets/
-│  ├─ css/
-│  │  └─ styles.css               Design tokens, layout, modals & responsive rules
-│  ├─ js/
-│  │  └─ main.js                  Scroll-spy, reveal, lightbox, video modal & filters
-│  └─ img/
-│     ├─ 3d/
-│     │  ├─ home/                 Environment renders & gallery thumbnails (.webp)
-│     │  └─ ice-dagger/           Prop renders & gallery thumbnails (.webp)
-│     ├─ brand/                   Channel logo (.webp)
-│     └─ video-posters/           Video card poster frames (.jpg)
-└─ media/
-   ├─ creative/                   Creative edits (.mp4, web-optimized)
-   ├─ freelance/                  Freelance client edits (.mp4, web-optimized)
-   └─ gaming/                     Gaming & channel motion graphics (.mp4, web-optimized)
+BL_ADAM_07_Portfolio/
+│
+├── index.html
+├── README.md
+│
+└── assets/
+    ├── ice-dagger/
+    │   ├── main-render.png
+    │   ├── alternate-view.png
+    │   ├── wireframe-full.png
+    │   ├── wireframe-detail.png
+    │   └── material-detail.png
+    │
+    └── home/
+        ├── main-render.png
+        ├── modeling-view.png
+        ├── wireframe.png
+        └── material-preview.png
 ```
 
-## Local Development
+## Run Locally
 
-Run `start.bat` on Windows, or start any static HTTP server from the project root (recommended so video range requests and seeking work properly):
+1. Download or clone this repository.
+2. Open the project folder.
+3. Double-click `index.html`.
+4. The portfolio will open in your web browser.
 
-```powershell
-cd D:\website
-python -m http.server 8080
-```
+No additional installation or build process is required.
 
-Then open `http://localhost:8080`.
+## Contact
 
-## Deploying to GitHub Pages
+- **Email:** vishnus200563@gmail.com
+- **Instagram:** [@bl_adam_07](https://www.instagram.com/bl_adam_07/)
+- **YouTube:** BL_ADAM_07
 
-1. Create a new repository on GitHub (for example, `portfolio` or `<username>.github.io`).
-2. Initialize Git and push this folder to the `main` branch:
+## License
 
-   ```powershell
-   cd D:\website
-   git init -b main
-   git add .
-   git commit -m "Initial portfolio release"
-   git remote add origin https://github.com/<username>/<repo>.git
-   git push -u origin main
-   ```
+The portfolio source code is available for viewing and learning. Artwork, renders, project images, and other creative assets belong to their respective creators. Please obtain permission before reusing them.
 
-3. On GitHub, open **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions** (the included `.github/workflows/deploy.yml` workflow deploys automatically on every push to `main`), or choose **Deploy from a branch (`main` / `(root)`)**.
+---
 
-## Updating Content
+**Designed and developed by BL_ADAM_07**
 
-- **Theme & Typography**: Edit CSS variables in `assets/css/styles.css` under `:root`.
-- **3D Projects**: Add full-resolution WebP renders and `-thumb.webp` thumbnails under `assets/img/3d/<project>/`, then add `<button data-full="..." data-group="...">` items in `index.html`.
-- **Videos**: Place web-optimized `.mp4` files in `media/<category>/` and poster images in `assets/img/video-posters/`, then add `<button class="video-card" ...>` entries inside `#videoGrid` in `index.html`. Filter counts and the hero counter update automatically.
+*Turning ideas into visual experiences.*
